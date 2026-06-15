@@ -1,0 +1,306 @@
+/* Pantalla Completa Inmersiva */
+.login-wrapper {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background-color: #0f111a;
+  display: flex;
+  overflow: hidden;
+}
+
+.login-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+/* Panel del Formulario */
+.login-form-section {
+  flex: 1;
+  background: #161925;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 520px;
+  width: 100%;
+  box-shadow: 10px 0 40px rgba(0, 0, 0, 0.4);
+  z-index: 5;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.login-header-box {
+  margin-bottom: 35px;
+}
+
+.unach-logo-img {
+  max-width: 160px;
+  margin: 0 auto 25px;
+  display: block;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+}
+.login-header-box h1 {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  letter-spacing: -0.5px;
+}
+
+.login-header-box .subtitle {
+  color: #79809a;
+  font-size: 14px;
+  margin: 0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Campos de Entrada Premium con Iconos */
+.input-group-premium {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group-premium label {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.input-wrapper-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 16px;
+  color: #4b5563;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  pointer-events: none;
+}
+
+.input-wrapper-icon input {
+  width: 100%;
+  padding: 15px 16px 15px 46px;
+  border-radius: 12px;
+  border: 2px solid #262b40;
+  background-color: #1e2235;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Enfoque e Iluminación de los Inputs */
+.input-wrapper-icon input:focus {
+  border-color: #eab308;
+  background-color: #22273d;
+  box-shadow: 0 0 15px rgba(234, 179, 8, 0.15);
+}
+
+.input-wrapper-icon input:focus ~ .input-icon,
+.input-wrapper-icon:focus-within .input-icon {
+  color: #eab308;
+}
+
+/* Configuración de Opciones Auxiliares */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.remember-me {
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.custom-checkbox {
+  accent-color: #eab308;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.forgot-password {
+  color: #eab308;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.forgot-password:hover {
+  color: #ca8a04;
+  text-decoration: underline;
+}
+
+/* Botón Iniciar Sesión con Degradado Energético */
+.btn-signin-premium {
+  background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
+  color: #0f111a;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(234, 179, 8, 0.25);
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn-signin-premium:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(234, 179, 8, 0.35);
+  background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
+}
+
+.btn-signin-premium:active {
+  transform: translateY(0);
+}
+
+/* Separador elegante */
+.divider-premium {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #4b5563;
+  font-size: 11px;
+  margin: 15px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.divider-premium::before,
+.divider-premium::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #262b40;
+}
+
+.divider-premium span {
+  padding: 0 15px;
+}
+
+/* Botón de Google Corporativo */
+
+/* Panel Derecho de Impacto Visual */
+.login-image-section {
+  flex: 1.5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0c10;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Capas de Iluminación de Fondo (Efecto Cyberpunk Soft) */
+.glow-sphere-1 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(234, 179, 8, 0.08) 0%, rgba(0,0,0,0) 70%);
+  top: 10%;
+  right: 5%;
+  border-radius: 50%;
+}
+
+.glow-sphere-2 {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.1) 0%, rgba(0,0,0,0) 70%);
+  bottom: -10%;
+  left: -5%;
+  border-radius: 50%;
+}
+
+/* Contenedor de la Mascota con Animación Dinámica */
+.mascot-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  animation: floatAnimation 5s ease-in-out infinite;
+}
+
+.jaguar-mascot-premium {
+  max-width: 50%;
+  height: auto;
+  object-fit: contain;
+  /* El círculo amarillo desapareció por completo; agregamos sombras de profundidad nítidas */
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.7)) 
+          drop-shadow(0 0 50px rgba(234, 179, 8, 0.04));
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.jaguar-mascot-premium:hover {
+  transform: scale(1.04) rotate(1deg);
+}
+
+/* Animación de Flotación Fluida */
+@keyframes floatAnimation {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Responsividad Avanzada */
+@media (max-width: 1024px) {
+  .login-form-section {
+    padding: 40px;
+    max-width: 450px;
+  }
+  .jaguar-mascot-premium {
+    max-width: 60%;
+  }
+}
+
+@media (max-width: 768px) {
+  .login-form-section {
+    max-width: 100%;
+    height: 100%;
+    box-shadow: none;
+    border-right: none;
+    padding: 40px 24px;
+  }
+  .login-image-section {
+    display: none; /* Se oculta el panel gráfico en móviles para enfocar el formulario */
+  }
+}
+.login-error-message {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #f87171;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+}

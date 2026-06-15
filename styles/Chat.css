@@ -1,0 +1,277 @@
+/* Contenedor Principal a Pantalla Completa */
+.chat-wrapper-premium {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background-color: #0f111a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Área del Chat */
+.chat-container-premium {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #161925;
+  position: relative;
+}
+
+/* Cabecera (Glassmorphism) */
+.chat-header-premium {
+  background: rgba(22, 25, 37, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 16px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  z-index: 10;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.user-info-premium {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar-premium {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
+.avatar-premium img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #1e2235;
+  border: 2px solid #262b40;
+}
+
+/* Indicador de "En línea" (Puntito verde) */
+.status-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  background-color: #10b981;
+  border: 2px solid #161925;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+}
+
+.user-details h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+.user-details p {
+  margin: 2px 0 0 0;
+  font-size: 13px;
+  color: #10b981; /* Verde esmeralda */
+  font-weight: 500;
+}
+
+.header-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.icon-btn:hover {
+  color: #eab308;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Área de Mensajes y Scrollbar Estilizado */
+.chat-messages-premium {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background-image: radial-gradient(circle at center, #1a1e2d 0%, #161925 100%);
+}
+
+/* Estilizar la barra de desplazamiento (Scrollbar) para que se vea premium */
+.chat-messages-premium::-webkit-scrollbar {
+  width: 6px;
+}
+.chat-messages-premium::-webkit-scrollbar-track {
+  background: transparent;
+}
+.chat-messages-premium::-webkit-scrollbar-thumb {
+  background: #262b40;
+  border-radius: 10px;
+}
+.chat-messages-premium::-webkit-scrollbar-thumb:hover {
+  background: #3b4260;
+}
+
+.chat-timestamp-premium {
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 500;
+  margin: 15px 0;
+  letter-spacing: 0.5px;
+}
+
+.message-row-premium {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  width: 100%;
+}
+
+.message-row-premium.user {
+  justify-content: flex-end;
+}
+
+.message-row-premium.bot {
+  justify-content: flex-start;
+}
+
+.bot-avatar-img-premium {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #1e2235;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Burbujas de Mensaje Premium */
+.message-bubble-premium {
+  max-width: 65%;
+  padding: 14px 20px;
+  font-size: 15px;
+  line-height: 1.5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+
+.message-bubble-premium.bot {
+  background-color: #1e2235;
+  color: #e2e8f0;
+  border: 1px solid #262b40;
+  border-radius: 20px 20px 20px 4px; /* Pico fino a la izquierda */
+}
+
+.message-bubble-premium.user {
+  background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
+  color: #0f111a;
+  font-weight: 500;
+  border-radius: 20px 20px 4px 20px; /* Pico fino a la derecha */
+  box-shadow: 0 4px 15px rgba(234, 179, 8, 0.2);
+}
+
+/* Área de Entrada de Texto */
+.chat-input-area-premium {
+  padding: 20px 30px;
+  background-color: #12141d;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.attach-btn {
+  background: none;
+  border: none;
+  color: #64748b;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 10px;
+}
+
+.attach-btn:hover {
+  color: #eab308;
+}
+
+.input-wrapper {
+  flex: 1;
+  background-color: #1e2235;
+  border-radius: 24px;
+  border: 1px solid #262b40;
+  padding: 4px 20px;
+  display: flex;
+  align-items: center;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-wrapper:focus-within {
+  border-color: #eab308;
+  box-shadow: 0 0 0 2px rgba(234, 179, 8, 0.1);
+}
+
+.input-wrapper input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 15px;
+  padding: 12px 0;
+  outline: none;
+}
+
+.input-wrapper input::placeholder {
+  color: #64748b;
+}
+
+/* Botón de Enviar con Efecto Glow */
+.send-btn-premium {
+  background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
+  border: none;
+  color: #0f111a;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(234, 179, 8, 0.3);
+  transition: all 0.3s ease;
+}
+
+.send-btn-premium:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(234, 179, 8, 0.4);
+}
+
+.send-btn-premium:active {
+  transform: translateY(0) scale(0.95);
+}
+
+.send-icon {
+  font-size: 16px;
+  margin-right: 2px; /* Centrado óptico del avión de papel */
+}
